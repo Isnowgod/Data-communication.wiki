@@ -46,5 +46,7 @@ In the future of this class, It is expected to improve the knowledge of Data com
 References-
 www.google.com
 c1c.net
+www.technopedia.com
+
 Data Communications And Computer Networks : A Business Users Approach
 book
