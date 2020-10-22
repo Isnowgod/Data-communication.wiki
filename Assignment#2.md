@@ -1,11 +1,13 @@
-Abstract
+Abstract-
 In the following assignment of the Data Communications class, a project where the network types, how does data travel from device to device is going to be explained.
 
-Introduction
+Introduction-
 In this assignment for the Data Communications class, network will be in depth explained in order to inform and expand the information about the topics related to the Data Communications.
 
 Methodology
-Tools used for Development
+
+
+Tools used for Development-
 Google Docs
 Microsoft Windows
 Google Chrome
@@ -29,19 +31,19 @@ Android (latest version)
 Data Used
 Images used from Google Images intended for educational use.
 
-Purpose of the development
+Purpose of the development-
 The purpose of the project is to acquire more knowledge of the class, through this project where network devices are going to be researched and information is going to be gathered.
 
-Results
+Results-
 The information gathered gives an understanding of the networking device, and provides a better understanding of it, which also be useful for further class content.
 
-Conclusion
+Conclusion-
 In conclusion, by researching the mentioned topic, people are going to be able to access the repository in order to acquire more knowledge and also provide a better understanding for the students of the class.
 
-Future Work
+Future Work-
 In the future of this class, It is expected to improve the knowledge of Data communications.
 
-References
+References-
 www.google.com
 c1c.net
 Data Communications And Computer Networks : A Business Users Approach
